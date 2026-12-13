@@ -1,8 +1,11 @@
 // ==UserScript==
 // @name         akkords.pro — транспонирование аккордов
 // @namespace    akkords-transpose
-// @version      1.1.0
+// @version      1.2.0
 // @description  Кнопки −/+ для сдвига аккордов на полтона, перерисовка аппликатур и запоминание шрифта на akkords.pro
+// @homepageURL  https://github.com/EvgeniyListyuk/akkords.pro-
+// @updateURL    https://raw.githubusercontent.com/EvgeniyListyuk/akkords.pro-/main/akkords-transpose.user.js
+// @downloadURL  https://raw.githubusercontent.com/EvgeniyListyuk/akkords.pro-/main/akkords-transpose.user.js
 // @match        https://akkords.pro/*
 // @run-at       document-idle
 // @grant        none
